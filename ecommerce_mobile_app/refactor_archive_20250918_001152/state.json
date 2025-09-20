@@ -1,0 +1,82 @@
+{
+  "session_id": "refactor_2024_01_15_1400",
+  "target_file": "/Users/rizkydewanto/Projects/fluid/ecommerce_mobile_app/lib/main.dart",
+  "started_at": "2024-01-15T14:00:00Z",
+  "current_phase": "phase_1_quick_wins",
+  "completed_tasks": [],
+  "pending_tasks": [
+    {
+      "id": 1,
+      "name": "Extract NavItem model",
+      "target": "lib/models/nav_item.dart",
+      "risk": "very_low",
+      "phase": 1
+    },
+    {
+      "id": 2,
+      "name": "Extract Constants",
+      "target": "lib/constants/",
+      "risk": "very_low",
+      "phase": 1
+    },
+    {
+      "id": 3,
+      "name": "Extract HomeScreen",
+      "target": "lib/screens/home_screen.dart",
+      "risk": "medium",
+      "phase": 2
+    },
+    {
+      "id": 4,
+      "name": "Extract CategoriesScreen",
+      "target": "lib/screens/categories_screen.dart",
+      "risk": "low",
+      "phase": 2
+    },
+    {
+      "id": 5,
+      "name": "Extract CartScreen",
+      "target": "lib/screens/cart_screen.dart",
+      "risk": "low",
+      "phase": 2
+    },
+    {
+      "id": 6,
+      "name": "Extract ProfileScreen",
+      "target": "lib/screens/profile_screen.dart",
+      "risk": "low",
+      "phase": 2
+    },
+    {
+      "id": 7,
+      "name": "Extract ProtectionScreen",
+      "target": "lib/screens/protection_screen.dart",
+      "risk": "low",
+      "phase": 2
+    },
+    {
+      "id": 8,
+      "name": "Extract Home Components",
+      "target": "lib/widgets/home/",
+      "risk": "medium",
+      "phase": 3
+    },
+    {
+      "id": 9,
+      "name": "Extract BottomNavigation",
+      "target": "lib/widgets/common/bottom_navigation_widget.dart",
+      "risk": "low",
+      "phase": 3
+    },
+    {
+      "id": 10,
+      "name": "Refactor MainScreen",
+      "target": "main.dart cleanup",
+      "risk": "high",
+      "phase": 4
+    }
+  ],
+  "validation_status": "pending",
+  "original_line_count": 411,
+  "target_line_count": "50-80"
+}
